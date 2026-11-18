@@ -1,4 +1,4 @@
-# 🎨 Image Colourisation using Deep Learning (U-Net + LAB)
+# Image Colourisation using Deep Learning (U-Net + LAB)
 
 A deep learning project that converts **grayscale face images into colour images**. A U-Net built in TensorFlow/Keras takes the **L (lightness)** channel of the LAB colour space and predicts the missing **a, b (colour)** channels.
 
