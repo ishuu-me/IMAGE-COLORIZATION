@@ -107,13 +107,13 @@ model.fit(X_train, y_train, validation_data=(X_val, y_val),
 ## 🚀 Getting started
 
 ### Run on Google Colab (recommended)
-1. Open `Image_Colourisation.ipynb` in [Google Colab](https://colab.research.google.com/github/ishuu9837/IMAGE-COLORIZATION/blob/main/Image_Colourisation.ipynb).
+1. Open `Image_Colourisation.ipynb` in [Google Colab](https://colab.research.google.com/github/ishuu-me/IMAGE-COLORIZATION/blob/main/Image_Colourisation.ipynb).
 2. Run all cells. The LFW dataset downloads automatically.
 3. When prompted at the end, upload a portrait photo to test.
 
 ### Run locally
 ```bash
-git clone https://github.com/ishuu9837/IMAGE-COLORIZATION.git
+git clone https://github.com/ishuu-me/IMAGE-COLORIZATION.git
 cd IMAGE-COLORIZATION
 pip install numpy matplotlib scikit-learn scikit-image tensorflow jupyter
 jupyter notebook Image_Colourisation.ipynb
@@ -153,7 +153,7 @@ jupyter notebook Image_Colourisation.ipynb
 ## 👤 Author
 
 **Y Eswar** · MTech Data Science, GITAM (Deemed to be University)
-GitHub: [@ishuu9837](https://github.com/ishuu9837)
+GitHub: [@ishuu-me](https://github.com/ishuu-me)
 
 ---
 
